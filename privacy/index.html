@@ -6,7 +6,7 @@
   <title>Privacy Policy — Ryval</title>
   <meta name="description" content="How Ryval, a product of Grove Innovation Corp., collects, uses, and protects your data. We don't track you, run ads, or sell your data." />
 
-  <link rel="canonical" href="https://ryval.net/privacy" />
+  <link rel="canonical" href="https://ryval.net/privacy/" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/assets/favicon.svg" />
   <meta name="theme-color" content="#ff6600" />
@@ -44,7 +44,7 @@
         </a>
         <h1>Privacy Policy</h1>
         <div class="legal-hero__meta">
-          <span><b>Effective date:</b> May 2, 2026</span>
+          <span><b>Effective date:</b> December 16, 2026</span>
           <span><b>Applies to:</b> Ryval, a product of Grove Innovation Corp.</span>
         </div>
       </div>
@@ -97,6 +97,17 @@
             <li>Activity entries you log (amount, date)</li>
             <li>Proof photos you upload, with optional descriptions</li>
             <li>Friend connections (when you send or accept a friend request)</li>
+            <li>Chat messages you send in challenge chats (see below)</li>
+          </ul>
+
+          <h3>Challenge chat</h3>
+          <p>Each challenge has a group chat for its participants. When you use it, we store:</p>
+          <ul>
+            <li>The messages you send, including replies, and when you sent, edited, or deleted them</li>
+            <li>When you last read each chat (to show unread counts) and whether you muted it</li>
+            <li>That you agreed to our <a href="/community-guidelines/">Community Guidelines</a>, and when</li>
+            <li>Reports you make about messages: the reason, any details you add, and a copy of the reported message</li>
+            <li>People you've blocked</li>
           </ul>
 
           <h3>Photos</h3>
@@ -123,7 +134,7 @@
           <ul>
             <li><strong>Camera</strong> — only when you choose to take a proof photo or set an avatar</li>
             <li><strong>Photo Library</strong> — only when you choose to select a photo from your library</li>
-            <li><strong>Notifications</strong> — to send you reminders, friend request alerts, and challenge updates</li>
+            <li><strong>Notifications</strong> — to send you reminders, friend request alerts, challenge updates, and new chat messages</li>
           </ul>
           <p>We do not request location, contacts, microphone, health data, or any other device permission.</p>
 
@@ -143,6 +154,8 @@
             <li>Display your profile, challenges, and activity to you and to people you've connected with</li>
             <li>Show challenge leaderboards to participants in those challenges</li>
             <li>Deliver push notifications you've subscribed to</li>
+            <li>Deliver chat messages to the other participants in a challenge</li>
+            <li>Review reported messages and enforce our <a href="/community-guidelines/">Community Guidelines</a>, including removing messages and suspending people from chat</li>
             <li>Allow other users to find and connect with you by username or email (subject to your privacy settings)</li>
             <li>Comply with our legal obligations</li>
           </ul>
@@ -157,14 +170,22 @@
           <ul>
             <li>Your username, full name, and avatar may be visible to friends and to participants in challenges you join</li>
             <li>Proof photos you upload to a challenge may be visible to other participants and to the challenge creator</li>
+            <li>Chat messages you send in a challenge are visible to everyone in that challenge, including people who join later. People who have blocked you don't see your messages</li>
+            <li>When you report a message, the person you reported is not told who reported them</li>
             <li>Your privacy settings (in Profile → Edit Profile) control who can send you friend requests, see your activity, or invite you to challenges</li>
           </ul>
+
+          <h3>Moderators</h3>
+          <p>
+            When a message is reported, Ryval moderators can see the report, the reported message, and
+            the account that sent it, so they can decide whether it breaks our Community Guidelines.
+          </p>
 
           <h3>Service providers</h3>
           <p>We share data only with the providers we need to operate the App:</p>
           <ul>
             <li><strong>Supabase</strong> — our database, authentication, and file storage provider. All account, challenge, photo, and notification data is stored in Supabase. See <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase's privacy practices</a>.</li>
-            <li><strong>Expo</strong> — our push notification delivery provider. Expo handles routing notifications from our servers to your device. See <a href="https://expo.dev/privacy" target="_blank" rel="noopener noreferrer">Expo's privacy policy</a>.</li>
+            <li><strong>Expo</strong> — our push notification delivery provider. Expo handles routing notifications from our servers to your device. Chat notifications include the sender's name, the challenge name, and a short preview of the message. See <a href="https://expo.dev/privacy" target="_blank" rel="noopener noreferrer">Expo's privacy policy</a>.</li>
           </ul>
           <p>We do not share your data with any other third parties.</p>
 
@@ -190,6 +211,14 @@
             Profile → Notification Settings inside the App.
           </p>
 
+          <h3>Chat</h3>
+          <ul>
+            <li><strong>Mute</strong> a challenge chat to stop its notifications</li>
+            <li><strong>Block</strong> someone to stop seeing their messages in every chat. You can unblock them from Profile → Blocked Users</li>
+            <li><strong>Edit</strong> a message within 15 minutes of sending it, or <strong>delete</strong> your own messages at any time. When you delete a message, we erase its text, unless it has been reported and is still under review (see Data Retention)</li>
+            <li><strong>Report</strong> messages that break our Community Guidelines</li>
+          </ul>
+
           <h3>Updating your account</h3>
           <p>You can update your name, username, avatar, and bio at any time from the Profile screen.</p>
 
@@ -206,15 +235,24 @@
             <li>Your activity history</li>
             <li>Your friend connections</li>
             <li>Your push notification tokens</li>
+            <li>Your chat messages, from every challenge chat (other participants will no longer see them)</li>
           </ul>
           <p>This action cannot be undone. Account deletion typically completes within seconds.</p>
 
           <h2 id="data-retention">6. Data Retention</h2>
           <p>
             We retain your information for as long as your account is active. When you delete your
-            account, we delete your data immediately as described above. Backups maintained by our
-            service providers may retain copies for up to 30 days before being purged on a rolling
-            basis.
+            account, we delete your data immediately as described above, with these exceptions for chat:
+          </p>
+          <ul>
+            <li><strong>Chat messages:</strong> we keep a private copy of your chat messages, along with your email, username, and name, for 90 days after you delete your account, so we can handle reports and safety issues. After 90 days we delete them permanently. It is not visible to other users; only Ryval staff can access it.</li>
+            <li><strong>Reports:</strong> reports about your messages are kept so we can finish reviewing them. After 90 days, we delete the reported message text and the link to your account.</li>
+            <li><strong>Legal holds:</strong> if we are required by law, or need to investigate a serious safety issue, we may keep this data longer, only for as long as necessary.</li>
+            <li><strong>Deleted messages under review:</strong> if you delete a message that someone has already reported and that is still under review, we keep a copy of its text with the report.</li>
+          </ul>
+          <p>
+            Backups maintained by our service providers may retain copies for up to 30 days before
+            being purged on a rolling basis.
           </p>
 
           <h2 id="security">7. Security</h2>
@@ -290,6 +328,7 @@
           <h4>Company</h4>
           <ul>
             <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/community-guidelines/">Community Guidelines</a></li>
             <li><a href="mailto:support@ryval.net">Contact support</a></li>
             <li><a href="mailto:support@ryval.net">support@ryval.net</a></li>
           </ul>
